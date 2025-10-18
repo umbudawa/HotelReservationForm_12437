@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="id" lang="id">
+  <head>
+    <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
+    <title>Formulir Reservation Hotel Room</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <h1><strong>Reservation Hotel Room</strong></h1>
+    <form action="" method="post" enctype="multipart/form-data">
+      <fieldset style="width: 50%; padding: 20px">
+        <legend>Personal Date</legend>
+
+        <label for="name">1. Name</label><br />
+        <input type="text" id="name" name="name" size="30" /><br /><br />
+
+        <label for="gender">2. Gender</label><br />
+        <input type="text" id="gender" name="gender" size="30" /><br /><br />
+
+        <label for="email">3. Email Address</label><br />
+        <input type="email" id="email" name="email" size="30" /><br /><br />
+
+        <label for="telp">4. Telp Number</label><br />
+        <input type="telp" id="telp" name="telp" size="30" /><br /><br />
+      </fieldset>
+
+      <p>Reservation Room form</p>
+      <div style="margin-left: 20px">
+        <label for="reservationname">1. Reservatorn Name</label><br />
+        <input type="text" id="reservationname" name="reservationname" size="30" /><br />
+
+        <label for="bookingdate">2. Booking Date</label><br />
+        <input type="text" id="bookingdate" name="bookingdate" size="30" /><br />
+
+        <label for="roomtype">3. Room Type</label><br />
+        <select id="roomtype" name="roomtype">
+          <option>Deluxe</option>
+          <option>Suite</option>
+          <option>Standard</option></select
+        ><br />
+
+        <label for="bedtype">4. Bed Type</label><br />
+        <select id="bedtype" name="bedtype">
+          <option>Singgle bed</option>
+          <option>Twin bed</option></select
+        ><br />
+
+        <label for="breakfast">5. Breakfast</label><br />
+        <label for="breakfast1"><input type="radio" id="breakfast1" name="breakfast" value="With Breakfast" /> With Breakfast</label>
+        <label for="breakfast2"><input type="radio" id="breakfast2" name="breakfast" value="Without Breakfast" /> Without Breakfast</label
+        ><br /><br />
+      </div>
+
+      <fieldset style="width: 50%; padding: 20px">
+        <legend><strong>Payment</strong></legend>
+
+        <label for="checkindate">1. Check in date</label><br />
+        <input type="text" id="checkindate" name="checkindate" size="30" /><br />
+
+        <label for="checkoutdate">2. Check out date</label><br />
+        <input type="checkoutdate" id="checkoutdate" name="checkoutdate" size="30" /><br />
+
+        <label for="paymentmethod">3. Payment Method</label><br />
+        <select id="paymentmethod" name="paymentmethod">
+          <option>cash</option>
+          <option>e-wallet</option>
+          <option>m-banking</option>
+          <option>debit</option></select
+        ><br />
+      </fieldset>
+      <input type="submit" id="submit" name="submit" value="Submit" />
+    </form>
+  </body>
+</html>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="id" lang="id">
+  <head>
+    <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
+    <title>Hotel Room Reservation Form</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🏨 Atma Hotel - Room Reservation</h1>
+
+      <form action="" method="post" enctype="multipart/form-data">
+        <!-- Personal Information Section -->
+        <fieldset class="form-section">
+          <legend class="section-title">📋 Personal Information</legend>
+
+          <div class="form-group">
+            <label for="name" class="required">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required="required" />
+          </div>
+
+          <div class="form-group">
+            <label for="gender" class="required">Gender</label>
+            <div class="radio-group">
+              <label for="male"> <input type="radio" id="male" name="gender" value="Male" required="required" /> Male </label>
+              <label for="female"> <input type="radio" id="female" name="gender" value="Female" required="required" /> Female </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="required">Email Address</label>
+            <input type="text" id="email" name="email" placeholder="example@gmail.com" required="required" />
+          </div>
+
+          <div class="form-group">
+            <label for="telp" class="required">Phone Number</label>
+            <input type="text" id="telp" name="telp" placeholder="+62 812-3456-7890" required="required" />
+          </div>
+        </fieldset>
+
+        <!-- Reservation Details Section -->
+        <fieldset class="form-section">
+          <legend class="section-title">🛌 Reservation Details</legend>
+
+          <div class="form-group">
+            <label for="reservationname" class="required">Reservation Name</label>
+            <input type="text" id="reservationname" name="reservationname" placeholder="Name as shown on ID" required="required" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkindate" class="required">Check-in Date</label>
+              <input type="text" id="checkindate" name="checkindate" required="required" />
+            </div>
+
+            <div class="form-group">
+              <label for="checkoutdate" class="required">Check-out Date</label>
+              <input type="text" id="checkoutdate" name="checkoutdate" required="required" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="roomtype" class="required">Room Type</label>
+              <select id="roomtype" name="roomtype" required="required">
+                <option value="">Select room type</option>
+                <option value="standard">Standard Room</option>
+                <option value="deluxe">Deluxe Room</option>
+                <option value="suite">Suite Room</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="bedtype" class="required">Bed Type</label>
+              <select id="bedtype" name="bedtype" required="required">
+                <option value="">Select bed type</option>
+                <option value="single">Single Bed</option>
+                <option value="twin">Twin Beds</option>
+                <option value="queen">Queen Bed</option>
+                <option value="king">King Bed</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="required">Breakfast Included</label>
+            <div class="radio-group">
+              <label for="breakfast1">
+                <input type="radio" id="breakfast1" name="breakfast" value="with" required="required" /> With Breakfast 🍳
+              </label>
+              <label for="breakfast2">
+                <input type="radio" id="breakfast2" name="breakfast" value="without" required="required" /> Without Breakfast
+              </label>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Payment Information Section -->
+        <fieldset class="form-section">
+          <legend class="section-title">💳 Payment Information</legend>
+
+          <div class="form-group">
+            <label for="paymentmethod" class="required">Payment Method</label>
+            <select id="paymentmethod" name="paymentmethod" required="required">
+              <option value="">Select payment method</option>
+              <option value="credit">Credit Card</option>
+              <option value="debit">Debit Card</option>
+              <option value="ewallet">E-Wallet</option>
+              <option value="mbanking">Mobile Banking</option>
+              <option value="cash">Cash</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="specialrequests">Special Requests</label>
+            <textarea id="specialrequests" name="specialrequests" placeholder="Any special requests or requirements..." rows="3"></textarea>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="reset" class="btn btn-secondary">Clear Form</button>
+          <button type="submit" class="btn btn-primary">Submit Reservation</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
